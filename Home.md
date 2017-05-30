@@ -10,3 +10,5 @@ Android Library is the Android Library.  It consists of three classes: [`Utils`]
 `BarcodeScanner` is a thin wrapper around the impressive [Zebra Crossing project](https://github.com/zxing/zxing).
 
 `BarcodeScanner` is an interface to the [Barcode Scanner](https://play.google.com/store/apps/details?id=com.google.zxing.client.android) app.  It uses the [Intent](https://developer.android.com/reference/android/content/Intent.html) mechanism to communicate with it.  If Barcode Scanner is not installed the user will be prompted to install it.
+
+Because Android Library contains everything in [ZXing Library](https://github.com/PhenoLibs/ZXingLibraryBuilder) using Android Library means there is no need to use ZXing Library.  You may want to not use Android Library and instead use ZXing Library if you just want `BarcodeScanner` without the other things that Android Library provides.
