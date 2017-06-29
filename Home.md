@@ -28,9 +28,9 @@ The `SharedPreferences` wrapper is actually two wrappers: [`BaseSharedPreference
 ### 6.  Scale
 [`Scale`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/usb/Scale.java) works with [ELANE USB Plus 5kg](http://www.elane.net/index.php?go=usb_plus5kg&category=usb_scales) scales.  Use `formattedRead()` to read data and have it in a formatted form (weight in grams).
 
-[`DeviceReader`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/usb/DeviceReader.java) works in the background to continuously read the scale.  In order to use it a programmer must initialize it by giving it a `formattedRead()` callback method that calls `Scale`&rsquo;s `formattedRead()` method.  To make it start reading call `execute()`.  To make it stop reading call `cancel()`.
+[`ScaleReader`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/usb/ScaleReader.java) works in the background to continuously read the scale.  To make it start reading call `execute()`.  To make it stop reading call `cancel()`.
 
-`Scale` and `DeviceReader` are two ways to work with a scale.  You should use one or the other but not both.
+`Scale` and `ScaleReader` are two ways to work with a scale.  You should use one or the other but not both.
 
 The Scale code uses [`Utils`](https://github.com/PhenoLibs/JavaLibraryBuilder/blob/master/javalib/src/main/java/org/wheatgenetics/javalib/Utils.java).  This means Android Library User must use Java Library.  To see how, visit [Using](https://github.com/PhenoLibs/JavaLibraryBuilder/wiki/Using) in its Wiki.
 
