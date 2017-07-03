@@ -45,7 +45,7 @@ First: If the `xml/` directory doesn&rsquo;t already exist inside `app/src/main/
 </resources>
 ```
 
-Second: Add the following elements to `app/src/main/AndroidManafest.xml`:
+Second: Add the following elements to `app/src/main/AndroidManifest.xml`:
 
 ```xml
 <manifest . . .>
