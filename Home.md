@@ -36,7 +36,7 @@ The Scale code uses [`Utils`](https://github.com/PhenoLibs/JavaLibraryBuilder/bl
 
 The app that imports Android Library and wants to work with a scale must make two resource changes: `device_filter.xml` and `AndroidManifest.xml`.
 
-First: If the `xml/` directory doesn&rsquo;t already exist inside `app/src/main/res/` then you must create it.  Then, create `device_filter.xml` inside of the directory with the following contents:
+First, `device_filter.xml`: If the `xml/` directory doesn&rsquo;t already exist inside `app/src/main/res/` then you must create it.  Then, create `device_filter.xml` inside of the directory with the following contents:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -45,7 +45,9 @@ First: If the `xml/` directory doesn&rsquo;t already exist inside `app/src/main/
 </resources>
 ```
 
-Second: Add the following elements to `app/src/main/AndroidManifest.xml`:
+(`31612` is ELANE&rsquo;s vendor id.)
+
+Second, `AndroidManifest.xml`: Add the following elements to `app/src/main/AndroidManifest.xml`:
 
 ```xml
 <manifest . . .>
