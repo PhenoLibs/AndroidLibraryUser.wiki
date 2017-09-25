@@ -7,6 +7,8 @@ Android Library User is a minimal Android Phone and Tablet app.  It is the scaff
 ### 1.  Overview and Utility Classes
 Android Library is the Android library.  It provides six features: utility classes, [`ChangeLogAlertDialog`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/changelog/ChangeLogAlertDialog.java), [`BarcodeScanner`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/zxing/BarcodeScanner.java), a [`SharedPreferences`](https://developer.android.com/reference/android/content/SharedPreferences.html) wrapper, [`AboutAlertDialog`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/about/AboutAlertDialog.java), and `Scale`.  Utility classes are inside the package `org.wheatgenetics.androidlibrary`, `ChangeLogAlertDialog` is inside the package `org.wheatgenetics.changelog`, and `BarcodeScanner` is inside the package `org.wheatgenetics.zxing`.  The `SharedPreferences` wrapper is inside the `org.wheatgenetics.sharedpreferences` package.  `AboutAlertDialog` is in `org.wheatgenetics.about` and `Scale` is in `org.wheatgenetics.usb`.
 
+Three of the utility classes are `AlertDialog` base classes.  A [class diagram](AlertDialog.png) shows some of their members and how they are related to each other.
+
 ### 2.  `ChangeLogAlertDialog`
 `ChangeLogAlertDialog` uses [`ChangeLog`](https://github.com/PhenoLibs/JavaLibraryBuilder/blob/master/javalib/src/main/java/org/wheatgenetics/changelog/ChangeLog.java).  This means Android Library User must use Java Library.  To see how, visit [Using](https://github.com/PhenoLibs/JavaLibraryBuilder/wiki/Using) in its Wiki.
 
@@ -36,7 +38,7 @@ The constructor&rsquo;s `versionName` parameter forms part of the text of the li
 
 [`OtherAppsAlertDialog`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/about/OtherAppsAlertDialog.java) displays [phenoApps](http://wheatgenetics.org/apps).  When `AboutAlertDialog` instantiates `OtherAppsAlertDialog` `AboutAlertDialog` tells `OtherAppsAlertDialog` what app it is in so that it can suppress it (prevent it from being displayed), hence the name: show the *other* apps.  It is possible, however, to display all the apps by using the `NONE` `Index`.
 
-`OtherAppsAlertDialog` can be used directly: it is not necessary to use `AboutAlertDialog` in order to display other phenoApps.  If you want to use `OtherAppsAlertDialog` directly, you may find the [class diagram](AboutAlertDialog.png) useful.
+`OtherAppsAlertDialog` can be used directly: it is not necessary to use `AboutAlertDialog` in order to display other phenoApps.  If you want to use `OtherAppsAlertDialog` directly, you may find the [dependency diagram](AboutAlertDialog.png) useful.
 
 ##### 5.d) Apparent Laziness
 `AboutAlertDialog` works hard to provide access to `OtherAppsAlertDialog` but does very little work to provide access to `ChangeLogAlertDialog`.  This was done because the code that Android Library is written for already has code that displays `ChangeLogAlertDialog` but has *no* code that displays `OtherAppsAlertDialog`.  Rather than duplicating the existing code `AboutAlertDialog` wants you to share that code with it.
