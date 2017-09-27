@@ -69,7 +69,7 @@ Second, `AndroidManifest.xml`: Add the following elements to `app/src/main/Andro
 
 ```xml
 <manifest . . .>
-    <uses-feature android:name="android.hardware.usb.host"/>
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
     .
     .
     .
