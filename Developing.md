@@ -5,12 +5,12 @@ Android Library User is made with [Android Studio](https://developer.android.com
 If Android Studio doesn't already have the required SDK components then they must be installed.  The required SDK components are
 
 - SDK Platforms
-    - Android 5.1 (Lollipop)
-        - Android SDK Platform 22
+    - Android API 28
+        - Android SDK Platform 28
         - (a system image if you're going to use an AVD)
 - SDK Tools
     - Android SDK Build-Tools
-        - 22.0.1
+        - 28.0.1
 
 ## After Cloning: `sdk.dir`
 If Android Studio doesn't do it for you then create a text file called `local.properties` and put it in the Android Library User Android project's root directory.  Inside `local.properties` add a line similar to this one:
