@@ -105,5 +105,4 @@ Second, `AndroidManifest.xml`: Add the following elements to `app/src/main/Andro
 ```
 
 ### 8.  Master-Detail Items
-Master-detail items are described by the three interfaces `Item`, `Items`, and `ItemsProvider`.  They work in conjunction with the [Android Library](https://github.com/PhenoLibs/AndroidLibraryBuilder).
-
+[Master-detail items](https://github.com/PhenoLibs/AndroidLibraryBuilder/wiki/MasterDetail) work in conjunction with the [Java Library](https://github.com/PhenoLibs/JavaLibraryBuilder).
