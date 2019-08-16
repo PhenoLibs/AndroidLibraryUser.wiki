@@ -2,10 +2,10 @@
 ### Description
 A fragment representing item content.  This fragment is contained in either a `ListActivity` in two-pane mode or in an `ItemActivity` in one-pane mode.
 ### `mstrdtl_item_fragment.xml`
--  Contains `masterDetailItemContentTextView` and `changeItemButton`.
+-  Contains `masterDetailItemContentTextView`, `upItemButton`, `changeItemButton`, and `downItemButton`.
 ### `ItemFragment.java`
 -  Depends on `mstrdtl_item_fragment.xml`.
--  Depends on `Item`.  Displays `Item` content.  May change `Item` content.
+-  Depends on `Item`.  Displays `Item` content.  May move or delete `Item` or change `Item` content.
 -  Expects position to be passed as argument.  Uses position to `get()` `Item`.
 -  Expects `CollapsingToolbarLayout` id to be passed as argument.  If it is passed then `ItemFragment` uses it to set the `CollapsingToolbarLayout`'s title.  If it is not passed then `ItemFragement` does nothing (it will not break).
 
